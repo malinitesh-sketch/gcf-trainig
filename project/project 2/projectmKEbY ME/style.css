@@ -1,0 +1,23 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:bisque;
+    align-items: center;
+
+}
+.container{
+    background-color: aquamarine;
+    padding: 25px;
+    margin:20px auto;
+    width: 300px;
+    border-radius: 5%;
+    box-shadow: 0px 0px 10px gray ;
+
+}
+
+#text{
+    padding: 5px;
+}
+button{
+    padding: 5px;
+    width: 70px;
+}
